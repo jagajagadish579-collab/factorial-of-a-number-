@@ -54,10 +54,11 @@ END
 ```
 OUTPUT
 
-(Keil output screenshot can be inserted here)
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/13a59669-1b95-49d9-8279-1403676294fa" />
 
 ---
 MANUAL CALCULATIONS
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bf6bef63-7585-4eda-83a3-26c95736b224" />
 
 ---
 
