@@ -25,10 +25,6 @@ To write and execute an Assembly language program to perform the factorial of a 
 
 ---
 
-## FLOWCHART
-<img width="506" height="525" alt="image" src="https://github.com/user-attachments/assets/f3b47187-6f0f-490c-8704-f2973cb2b276" />
-
-
 ---
 
 ## PROGRAM
@@ -54,11 +50,9 @@ END
 ```
 OUTPUT
 
-<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/13a59669-1b95-49d9-8279-1403676294fa" />
+<img width="960" height="1280" alt="WhatsApp Image 2026-12-04 at 9 01 03 AM" src="https://github.com/user-attachments/assets/88afb6a2-dbd7-401d-ac01-42653b717294" />
 
 ---
-MANUAL CALCULATIONS
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/bf6bef63-7585-4eda-83a3-26c95736b224" />
 
 ---
 
